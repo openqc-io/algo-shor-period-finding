@@ -5,9 +5,12 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "Core period-finding subroutine of Shor's algorithm: find the period r of f(x) = 7^x mod 15.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
-    "cryptography",
-    "education"
+    "cryptography"
   ],
   "techniques": [
     "gate"
@@ -21,9 +24,10 @@
     "factoring",
     "period-finding"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 1994
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
